@@ -1,0 +1,76 @@
+# Build outputs
+/build
+/bin
+/obj
+/out
+build/
+BUILD/
+OBJ/
+obj/
+Listings/
+listings/
+
+# EIDE user settings
+/.eide/log
+/.eide.usr.ctx.json
+
+# VS Code user settings
+/.vscode/settings.json
+
+# Keil MDK outputs
+*.ept
+*.eide-template
+*.hex
+*.bin
+*.map
+*.lst
+*.dep
+*.lnp
+*.o
+*.d
+*.crf
+*.sct
+*.iex
+*.uvopt
+*.uvoptx
+*.uvproj
+*.uvprojx
+*.uvgui*
+*.uvdata
+
+# Keil-specific text outputs
+/build/**/*.txt
+
+# J-Link files
+JLinkLog.txt
+JLinkSettings.ini
+JLinkGlobalSettings.txt
+debug.gdb
+
+# AI development tools (保留 .claude)
+/.superpowers/
+/docs/
+
+# Serial logs
+Doc/usartlog/
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# IDE temp files
+*.swp
+*.swo
+*~
+
+# User config
+*.user
+
+# Backup files
+*.backup
+*.bkp
+
+# Temp files
+*.tmp
+*.temp
+*.log

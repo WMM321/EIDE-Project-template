@@ -1,0 +1,88 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "EIDE: Build Project",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "echo 请使用 EIDE 扩展的构建功能 (Ctrl+F9) 或通过菜单: EIDE -> Build Project"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            }
+        },
+        {
+            "label": "EIDE: Clean Project",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "echo 请使用 EIDE 扩展的清理功能 (Ctrl+F10) 或通过菜单: EIDE -> Clean Project"
+            ],
+            "group": "build",
+            "problemMatcher": [],
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            }
+        },
+        {
+            "label": "EIDE: Rebuild Project",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "echo 请使用 EIDE 扩展的重新构建功能 或通过菜单: EIDE -> Rebuild Project"
+            ],
+            "group": "build",
+            "problemMatcher": [],
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            }
+        },
+        {
+            "label": "Flash Firmware (OpenOCD)",
+            "type": "shell",
+            "command": "openocd",
+            "args": [
+                "-f",
+                "interface/stlink-v2.cfg",
+                "-f",
+                "target/stm32f1x.cfg",
+                "-c",
+                "program ${workspaceFolder}/build/STM32F103C8/EIDE-Project.axf reset exit"
+            ],
+            "group": "build",
+            "problemMatcher": [],
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            }
+        }
+    ]
+}

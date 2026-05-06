@@ -1,0 +1,39 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "cwd": "${workspaceRoot}",
+            "type": "cortex-debug",
+            "request": "launch",
+            "name": "ST-Link: OpenOCD",
+            "servertype": "openocd",
+            "runToEntryPoint": "main",
+            "configFiles": [
+                "interface/stlink-v2.cfg",
+                "target/stm32f1x.cfg"
+            ],
+            "loadFiles": [
+                "build/STM32F103C8/EIDE-Project.hex"
+            ],
+            "symbolFiles": [
+                "build/STM32F103C8/EIDE-Project.axf"
+            ]
+        },
+        {
+            "cwd": "${workspaceRoot}",
+            "type": "cortex-debug",
+            "request": "launch",
+            "name": "J-Link: SWD",
+            "servertype": "jlink",
+            "interface": "swd",
+            "runToEntryPoint": "main",
+            "device": "STM32F103C8",
+            "loadFiles": [
+                "build/STM32F103C8/EIDE-Project.hex"
+            ],
+            "symbolFiles": [
+                "build/STM32F103C8/EIDE-Project.axf"
+            ]
+        }
+    ]
+}
