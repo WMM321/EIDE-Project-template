@@ -54,7 +54,7 @@ STM32F103C8T6 基础工程模板，适用于快速启动新的嵌入式开发项
 │   ├── main.c          # 系统初始化、主循环
 │   └── stm32f10x_it.c  # 中断处理函数
 ├── CORE/           # Cortex-M3 内核和启动文件
-├── STM32F10x_FWLib/# 标准外设库 (精简版)
+├── STM32F10x_FWLib/# 标准外设库 (完整版)
 ├── SYSTEM/         # 系统工具
 │   ├── delay/      # SysTick 延时
 │   ├── sys/        # 时钟、JTAG 配置

@@ -4,7 +4,7 @@
   * @author  EIDE Project Template
   * @version V1.0
   * @date    2026-05-04
-  * @brief   Library configuration file - 精简版 (仅保留必要外设)
+  * @brief   Library configuration file - 按需启用外设
   ******************************************************************************
   */
 

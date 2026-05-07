@@ -40,6 +40,7 @@ listings/
 
 # Keil-specific text outputs
 /build/**/*.txt
+RTE_Components.h
 
 # J-Link files
 JLinkLog.txt

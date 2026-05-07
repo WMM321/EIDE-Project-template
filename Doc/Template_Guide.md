@@ -24,7 +24,7 @@ EIDE-Project/
 │   └── system_stm32f10x.c  # 系统配置
 ├── CORE/               # Cortex-M3 内核和启动文件
 │   ├── core_cm3.c/h        # CMSIS 核心支持
-│   └── startup_stm32f10x_*.s  # 启动文件 (ld/md/hd)
+│   └── startup_stm32f10x_md.s  # 启动文件 (中密度)
 ├── STM32F10x_FWLib/   # ST 标准外设库
 │   ├── inc/                # 头文件
 │   └── src/                # 源文件
@@ -288,10 +288,11 @@ toolchain: GCC  # 或 AC5
 
 2. **更换启动文件**
 
-   在 `CORE/` 目录选择:
-   - `startup_stm32f10x_ld.s` - 低密度
-   - `startup_stm32f10x_md.s` - 中密度 (默认)
-   - `startup_stm32f10x_hd.s` - 高密度
+   本模板默认包含 `startup_stm32f10x_md.s`（中密度）。
+   如需更换芯片密度，从 STM32 标准外设库获取对应启动文件：
+   - `startup_stm32f10x_ld.s` - 低密度 (≤32KB Flash)
+   - `startup_stm32f10x_md.s` - 中密度 (≤128KB Flash) ← 当前使用
+   - `startup_stm32f10x_hd.s` - 高密度 (>128KB Flash)
 
 3. **调整存储布局**
 

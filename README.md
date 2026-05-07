@@ -13,7 +13,7 @@
 - **串口驱动**：USART1 用于 printf 调试输出
 - **系统层**：SysTick 延时、时钟配置、位带操作
 
-其他外设库已精简，仅保留 GPIO、TIM、USART、DMA、RCC、NVIC。
+完整 STM32 标准外设库已包含在 `STM32F10x_FWLib/` 中，按需在 `stm32f10x_conf.h` 中启用。
 
 ---
 
@@ -191,9 +191,9 @@ ROM: 5.2% (3.3KB/64.0KB)
 │   └── stm32f10x_it.c # 中断处理
 ├── CORE/              # 核心层
 │   ├── core_cm3.c/h   # Cortex-M3 核心文件
-│   └── startup_stm32f10x_hd.s  # 启动文件
-├── STM32F10x_FWLib/   # STM32 标准外设库 (精简版)
-│   ├── inc/           # 头文件 (仅保留必要外设)
+│   └── startup_stm32f10x_md.s  # 启动文件 (中密度)
+├── STM32F10x_FWLib/   # STM32 标准外设库 (完整版)
+│   ├── inc/           # 头文件
 │   └── src/           # 源文件
 ├── SYSTEM/            # 系统层
 │   ├── delay/         # SysTick 延时
