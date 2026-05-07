@@ -18,7 +18,7 @@ virtualFolder:
       files:
         - path: CORE/core_cm3.c
         - path: CORE/core_cm3.h
-        - path: CORE/startup_stm32f10x_hd.s
+        - path: CORE/startup_stm32f10x_md.s
       folders: []
     - name: STM32F10x_FWLib
       files:
